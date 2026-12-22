@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="time_difference_short_days">
+        <item quantity="other">%dມ</item>
+        <item quantity="one">%dມ</item>
+    </plurals>
+    <plurals name="time_difference_short_hours">
+        <item quantity="other">%dຊມ</item>
+        <item quantity="one">%dຊມ</item>
+    </plurals>
+    <plurals name="time_difference_short_minutes">
+        <item quantity="other">%dນທ</item>
+        <item quantity="one">%dນທ</item>
+    </plurals>
+    <plurals name="time_difference_words_days">
+        <item quantity="other">%d ມື້</item>
+        <item quantity="one">%d ມື້</item>
+    </plurals>
+    <plurals name="time_difference_words_hours">
+        <item quantity="other">%d ຊົ່ວໂມງ</item>
+        <item quantity="one">%d ຊົ່ວໂມງ</item>
+    </plurals>
+    <plurals name="time_difference_words_minutes">
+        <item quantity="other">%d ນທ</item>
+        <item quantity="one">%d ນທ</item>
+    </plurals>
+</resources>

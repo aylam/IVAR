@@ -1,0 +1,36 @@
+version: 2.12.1
+apkFileName: GymMane-arm64-v8a.apk
+usesFramework:
+  ids:
+  - 1
+sdkInfo:
+  minSdkVersion: 26
+  targetSdkVersion: 36
+packageInfo:
+  forcedPackageId: 127
+versionInfo:
+  versionCode: 20
+  versionName: 4.7
+doNotCompress:
+- arsc
+- jpg
+- png
+- so
+- wav
+- webp
+- assets/dexopt/baseline.prof
+- assets/dexopt/baseline.profm
+
+
+
+
+
+
+
+
+
+
+
+
+
+

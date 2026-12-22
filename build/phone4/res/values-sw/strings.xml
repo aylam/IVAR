@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="abc_action_bar_up_description">Sogeza juu</string>
+    <string name="abc_action_mode_done">Nimemaliza</string>
+    <string name="abc_menu_alt_shortcut_label">Alt+</string>
+    <string name="abc_menu_ctrl_shortcut_label">Ctrl+</string>
+    <string name="abc_menu_delete_shortcut_label">delete</string>
+    <string name="abc_menu_enter_shortcut_label">enter</string>
+    <string name="abc_menu_function_shortcut_label">Function+</string>
+    <string name="abc_menu_meta_shortcut_label">Meta+</string>
+    <string name="abc_menu_shift_shortcut_label">Shift+</string>
+    <string name="abc_menu_space_shortcut_label">space</string>
+    <string name="abc_menu_sym_shortcut_label">Sym+</string>
+    <string name="abc_prepend_shortcut_label">Menu+</string>
+    <string name="abc_searchview_description_clear">Futa hoja</string>
+    <string name="abc_searchview_description_search">Tafuta</string>
+    <string name="abc_searchview_description_submit">Wasilisha hoja</string>
+    <string name="abc_searchview_description_voice">Kutafuta kwa kutamka</string>
+    <string name="call_notification_answer_action">Jibu</string>
+    <string name="call_notification_answer_video_action">Video</string>
+    <string name="call_notification_decline_action">Kataa</string>
+    <string name="call_notification_hang_up_action">Kata simu</string>
+    <string name="call_notification_incoming_text">Simu uliyopigiwa</string>
+    <string name="call_notification_ongoing_text">Simu inayoendelea</string>
+    <string name="call_notification_screening_text">Inachuja simu unayopigiwa</string>
+    <string name="copy">Nakili</string>
+    <string name="copy_toast_msg">Imenakili kiungo kwenye ubao wa kunakili</string>
+    <string name="fallback_menu_item_copy_link">Nakili kiungo</string>
+    <string name="fallback_menu_item_open_in_browser">Fungua katika kivinjari</string>
+    <string name="fallback_menu_item_share_link">Shiriki kiungo</string>
+    <string name="not_set">Haijawekwa</string>
+    <string name="search_menu_title">Tafuta</string>
+    <string name="status_bar_notification_info_overflow">999+</string>
+    <string name="time_difference_now">Sasa</string>
+    <string name="time_difference_short_days_and_hours">%1$s %2$s</string>
+    <string name="time_difference_short_hours_and_minutes">%1$s %2$s</string>
+    <string name="v7_preference_off">IMEZIMWA</string>
+    <string name="v7_preference_on">IMEWASHWA</string>
+</resources>

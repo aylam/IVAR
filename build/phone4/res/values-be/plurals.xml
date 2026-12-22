@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="time_difference_short_days">
+        <item quantity="other">%d сут</item>
+        <item quantity="one">%d сут</item>
+        <item quantity="few">%d сут</item>
+        <item quantity="many">%d сут</item>
+    </plurals>
+    <plurals name="time_difference_short_hours">
+        <item quantity="other">%d гадз</item>
+        <item quantity="one">%d гадз</item>
+        <item quantity="few">%d гадз</item>
+        <item quantity="many">%d гадз</item>
+    </plurals>
+    <plurals name="time_difference_short_minutes">
+        <item quantity="other">%d хв</item>
+        <item quantity="one">%d хв</item>
+        <item quantity="few">%d хв</item>
+        <item quantity="many">%d хв</item>
+    </plurals>
+    <plurals name="time_difference_words_days">
+        <item quantity="other">%d дня</item>
+        <item quantity="one">%d дзень</item>
+        <item quantity="few">%d дні</item>
+        <item quantity="many">%d дзён</item>
+    </plurals>
+    <plurals name="time_difference_words_hours">
+        <item quantity="other">%d гадзіны</item>
+        <item quantity="one">%d гадзіна</item>
+        <item quantity="few">%d гадзіны</item>
+        <item quantity="many">%d гадзін</item>
+    </plurals>
+    <plurals name="time_difference_words_minutes">
+        <item quantity="other">%d хв</item>
+        <item quantity="one">%d хв</item>
+        <item quantity="few">%d хв</item>
+        <item quantity="many">%d хв</item>
+    </plurals>
+</resources>

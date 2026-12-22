@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="time_difference_short_days">
+        <item quantity="other">%dदि</item>
+        <item quantity="one">%dदि</item>
+    </plurals>
+    <plurals name="time_difference_short_hours">
+        <item quantity="other">%dता</item>
+        <item quantity="one">%dता</item>
+    </plurals>
+    <plurals name="time_difference_short_minutes">
+        <item quantity="other">%dमि</item>
+        <item quantity="one">%dमि</item>
+    </plurals>
+    <plurals name="time_difference_words_days">
+        <item quantity="other">%d दि</item>
+        <item quantity="one">%d दि</item>
+    </plurals>
+    <plurals name="time_difference_words_hours">
+        <item quantity="other">%d ता</item>
+        <item quantity="one">%d ता</item>
+    </plurals>
+    <plurals name="time_difference_words_minutes">
+        <item quantity="other">%d मि</item>
+        <item quantity="one">%d मि</item>
+    </plurals>
+</resources>

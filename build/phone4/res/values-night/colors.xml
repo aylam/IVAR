@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="live_accent">#ffd9a184</color>
+    <color name="live_done">#ff8fa377</color>
+    <color name="live_idle">#ff2b2b2b</color>
+    <color name="live_ink">#ffffffff</color>
+    <color name="live_on_accent">#ff0c0b0a</color>
+    <color name="live_on_done">#ff0c0b0a</color>
+    <color name="live_on_pause">#ff0c0b0a</color>
+    <color name="live_pause">#ffe0b15a</color>
+</resources>

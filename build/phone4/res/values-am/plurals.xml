@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="time_difference_short_days">
+        <item quantity="other">%d ቀ</item>
+        <item quantity="one">%d ቀ</item>
+    </plurals>
+    <plurals name="time_difference_short_hours">
+        <item quantity="other">%d ሰ</item>
+        <item quantity="one">%d ሰ</item>
+    </plurals>
+    <plurals name="time_difference_short_minutes">
+        <item quantity="other">%d ደ</item>
+        <item quantity="one">%d ደ</item>
+    </plurals>
+    <plurals name="time_difference_words_days">
+        <item quantity="other">%d ቀኖች</item>
+        <item quantity="one">%d ቀን</item>
+    </plurals>
+    <plurals name="time_difference_words_hours">
+        <item quantity="other">%d ሰዓቶች</item>
+        <item quantity="one">%d ሰዓት</item>
+    </plurals>
+    <plurals name="time_difference_words_minutes">
+        <item quantity="other">%d ደቂቃዎች</item>
+        <item quantity="one">%d ደቂቃ</item>
+    </plurals>
+</resources>

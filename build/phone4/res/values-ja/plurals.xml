@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="time_difference_short_days">
+        <item quantity="other">%d 日</item>
+        <item quantity="one">%d 日</item>
+    </plurals>
+    <plurals name="time_difference_short_hours">
+        <item quantity="other">%d 時間</item>
+        <item quantity="one">%d 時間</item>
+    </plurals>
+    <plurals name="time_difference_short_minutes">
+        <item quantity="other">%d 分</item>
+        <item quantity="one">%d 分</item>
+    </plurals>
+    <plurals name="time_difference_words_days">
+        <item quantity="other">%d 日</item>
+        <item quantity="one">%d 日</item>
+    </plurals>
+    <plurals name="time_difference_words_hours">
+        <item quantity="other">%d 時間</item>
+        <item quantity="one">%d 時間</item>
+    </plurals>
+    <plurals name="time_difference_words_minutes">
+        <item quantity="other">%d 分</item>
+        <item quantity="one">%d 分</item>
+    </plurals>
+</resources>

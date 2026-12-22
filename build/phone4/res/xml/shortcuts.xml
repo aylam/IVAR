@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut android:icon="@drawable/ic_shortcut_play" android:enabled="true" android:shortcutId="start_workout" android:shortcutShortLabel="@string/shortcut_start_short" android:shortcutLongLabel="@string/shortcut_start_long">
+        <intent android:targetPackage="fit.ivar.tracker" android:action="android.intent.action.MAIN" android:targetClass="com.gymmane.app.MainActivity">
+            <extra android:name="gymmane_open" android:value="play" />
+        </intent>
+    </shortcut>
+</shortcuts>
+

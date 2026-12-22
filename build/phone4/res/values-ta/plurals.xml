@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="time_difference_short_days">
+        <item quantity="other">%dநா</item>
+        <item quantity="one">%dநா</item>
+    </plurals>
+    <plurals name="time_difference_short_hours">
+        <item quantity="other">%dம.நே.</item>
+        <item quantity="one">%dம.நே.</item>
+    </plurals>
+    <plurals name="time_difference_short_minutes">
+        <item quantity="other">%dநிமி</item>
+        <item quantity="one">%dநிமி</item>
+    </plurals>
+    <plurals name="time_difference_words_days">
+        <item quantity="other">%d நாட்கள்</item>
+        <item quantity="one">%d நாள்</item>
+    </plurals>
+    <plurals name="time_difference_words_hours">
+        <item quantity="other">%d மணிநேரம்</item>
+        <item quantity="one">%d மணிநேரம்</item>
+    </plurals>
+    <plurals name="time_difference_words_minutes">
+        <item quantity="other">%d நிமி</item>
+        <item quantity="one">%d நிமி</item>
+    </plurals>
+</resources>

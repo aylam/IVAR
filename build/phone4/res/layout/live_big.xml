@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <TextView android:textSize="17.0sp" android:ellipsize="end" android:id="@id/live_title" android:layout_width="fill_parent" android:layout_height="wrap_content" android:maxLines="2" android:fontFamily="@font/nunito_extrabold" style="@android:style/TextAppearance.Material.Notification.Title" />
+            <TextView android:ellipsize="end" android:id="@id/live_detail" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:singleLine="true" style="@android:style/TextAppearance.Material.Notification" />
+        </LinearLayout>
+        <Chronometer android:textSize="38.0sp" android:textColor="@color/live_accent" android:id="@id/live_clock" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" android:fontFamily="@font/nunito_extrabold" android:layout_marginStart="12.0dip" />
+    </LinearLayout>
+    <ProgressBar android:id="@id/live_progress" android:layout_width="fill_parent" android:layout_height="6.0dip" android:layout_marginTop="12.0dip" android:progressTint="@color/live_accent" android:progressBackgroundTint="@color/live_accent" style="@android:style/Widget.Material.ProgressBar.Horizontal" />
+    <TextView android:textSize="12.0sp" android:ellipsize="end" android:id="@id/live_next" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:singleLine="true" style="@android:style/TextAppearance.Material.Notification" />
+</LinearLayout>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="time_difference_short_days">
+        <item quantity="other">Siku %d</item>
+        <item quantity="one">Siku %d</item>
+    </plurals>
+    <plurals name="time_difference_short_hours">
+        <item quantity="other">Saa %d</item>
+        <item quantity="one">Saa %d</item>
+    </plurals>
+    <plurals name="time_difference_short_minutes">
+        <item quantity="other">Dak %d</item>
+        <item quantity="one">Dak %d</item>
+    </plurals>
+    <plurals name="time_difference_words_days">
+        <item quantity="other">Siku %d</item>
+        <item quantity="one">Siku %d</item>
+    </plurals>
+    <plurals name="time_difference_words_hours">
+        <item quantity="other">Saa %d</item>
+        <item quantity="one">Saa %d</item>
+    </plurals>
+    <plurals name="time_difference_words_minutes">
+        <item quantity="other">Dak %d</item>
+        <item quantity="one">Dak %d</item>
+    </plurals>
+</resources>

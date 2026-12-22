@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="time_difference_short_days">
+        <item quantity="other">දින %d</item>
+        <item quantity="one">දින %d</item>
+    </plurals>
+    <plurals name="time_difference_short_hours">
+        <item quantity="other">පැය %d</item>
+        <item quantity="one">පැය %d</item>
+    </plurals>
+    <plurals name="time_difference_short_minutes">
+        <item quantity="other">මිනි %d</item>
+        <item quantity="one">මිනි %d</item>
+    </plurals>
+    <plurals name="time_difference_words_days">
+        <item quantity="other">දින %d</item>
+        <item quantity="one">දින %d</item>
+    </plurals>
+    <plurals name="time_difference_words_hours">
+        <item quantity="other">පැය %d</item>
+        <item quantity="one">පැය %d</item>
+    </plurals>
+    <plurals name="time_difference_words_minutes">
+        <item quantity="other">මිනි %d</item>
+        <item quantity="one">මිනි %d</item>
+    </plurals>
+</resources>

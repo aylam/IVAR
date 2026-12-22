@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="time_difference_short_days">
+        <item quantity="other">%dଦି</item>
+        <item quantity="one">%dଦି</item>
+    </plurals>
+    <plurals name="time_difference_short_hours">
+        <item quantity="other">%dଘ</item>
+        <item quantity="one">%dଘ</item>
+    </plurals>
+    <plurals name="time_difference_short_minutes">
+        <item quantity="other">%dମି</item>
+        <item quantity="one">%dମି</item>
+    </plurals>
+    <plurals name="time_difference_words_days">
+        <item quantity="other">%d ଦିନ</item>
+        <item quantity="one">%d ଦିନ</item>
+    </plurals>
+    <plurals name="time_difference_words_hours">
+        <item quantity="other">%d ଘଣ୍ଟା</item>
+        <item quantity="one">%d ଘଣ୍ଟା</item>
+    </plurals>
+    <plurals name="time_difference_words_minutes">
+        <item quantity="other">%d ମିନିଟ</item>
+        <item quantity="one">%d ମିନିଟ</item>
+    </plurals>
+</resources>
